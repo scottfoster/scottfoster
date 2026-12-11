@@ -1,6 +1,6 @@
 ### Hi, I'm Scott 👋
 
-I build games and the tech behind them.
+I build products end to end, from location-based games to forensic genealogy software.
 
 - 🎈 Creator of **[SkyDrift](https://skydrift.world)**, a real-world hot air balloon game published by Freeze Tag
 - 🧬 Creator of **[CanopyLink](https://canopylink.org)**, investigative genetic genealogy software for solving unknown parentage and cold cases
